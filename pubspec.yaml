@@ -32,7 +32,7 @@ dependencies:
   dartz: ^0.10.1
   desktop_drop: ^0.8.4
   equatable: ^3.0.0
-  bloc: ^9.2.2
+  bloc: ^9.2.3
   flutter_bloc: ^9.1.2
   lottie: ^3.8.2
   markdown_toolbar: ^0.5.0
