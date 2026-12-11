@@ -50,7 +50,7 @@ dependency_overrides:
   archive: ^3.6.1
 
 dev_dependencies:
-  bloc_test: ^10.0.1
+  bloc_test: ^10.0.2
   flutter_test:
     sdk: flutter
   mocktail: ^1.0.5
